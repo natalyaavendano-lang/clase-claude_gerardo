@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #1a0a00;
+  --foreground: #F5E6C8;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(211, 166, 37, 0.6), 0 0 40px rgba(211, 166, 37, 0.3);
+  }
+  .border-gold {
+    border-color: #D3A625;
+  }
+  .bg-parchment {
+    background-color: #F5E6C8;
+  }
+}
