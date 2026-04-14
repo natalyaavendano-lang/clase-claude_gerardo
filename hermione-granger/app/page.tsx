@@ -36,7 +36,7 @@ export default function Home() {
         />
         <div className="relative z-10 max-w-3xl mx-auto">
           <p className="text-[#D3A625] tracking-[0.4em] text-sm mb-4 uppercase">
-            Hogwarts · Gryffindor · 1991–1998
+            Hogwarts · Gryffindor
           </p>
           <h1 className="text-5xl md:text-7xl font-bold text-[#F5E6C8] mb-4 leading-tight"
             style={{ textShadow: "0 0 40px rgba(211,166,37,0.4)" }}>
