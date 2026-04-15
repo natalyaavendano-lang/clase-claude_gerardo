@@ -14,6 +14,13 @@ body {
 }
 
 @layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
   .text-shadow-glow {
     text-shadow: 0 0 20px rgba(211, 166, 37, 0.6), 0 0 40px rgba(211, 166, 37, 0.3);
   }
